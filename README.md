@@ -1,11 +1,11 @@
 # Awesome axum with stars
 
 [axum](https://crates.io/crates/axum) is an HTTP routing and request-handling library written in Rust that focuses on ergonomics and modularity.
-[repository](https://github.com/tokio-rs/axum) ⭐ 27,929 | 🐛 110 | 🌐 Rust | 📅 2026-11-21
+[repository](https://github.com/tokio-rs/axum) ⭐ 27,946 | 🐛 110 | 🌐 Rust | 📅 2026-11-21
 
 This page contains a list of axum-related crates, project showcases, tutorials, videos, and other assorted items.
 
-It started as a copy of the `ECOSYSTEM.md` file of the [repository of axum](https://github.com/tokio-rs/axum) ⭐ 27,929 | 🐛 110 | 🌐 Rust | 📅 2026-11-21 when it was [removed](https://github.com/tokio-rs/axum/pull/3737) ⭐ 27,929 | 🐛 110 | 🌐 Rust | 📅 2026-11-21. After a brief maintenance as part of the 📖 [Code Maven axum book](https://axum.code-maven.com/) it was moved to the 🎉 [awesome axum](https://github.com/szabgab/awesome-axum) repository.
+It started as a copy of the `ECOSYSTEM.md` file of the [repository of axum](https://github.com/tokio-rs/axum) ⭐ 27,946 | 🐛 110 | 🌐 Rust | 📅 2026-11-21 when it was [removed](https://github.com/tokio-rs/axum/pull/3737) ⭐ 27,946 | 🐛 110 | 🌐 Rust | 📅 2026-11-21. After a brief maintenance as part of the 📖 [Code Maven axum book](https://axum.code-maven.com/) it was moved to the 🎉 [awesome axum](https://github.com/szabgab/awesome-axum) repository.
 
 ## Contribution
 
@@ -19,10 +19,10 @@ I have not checked these projects and I don't necessarily recommend them. Use th
 
 ## 📦 Community maintained axum ecosystem
 
-* [loco.rs](https://github.com/loco-rs/loco) ⭐ 9,661 | 🐛 21 | 🌐 Rust | 📅 2026-11-06: A full stack Web and API productivity framework similar to Rails, based on axum.
+* [loco.rs](https://github.com/loco-rs/loco) ⭐ 9,665 | 🐛 21 | 🌐 Rust | 📅 2026-11-06: A full stack Web and API productivity framework similar to Rails, based on axum.
 * [socketioxide](https://github.com/totodore/socketioxide) ⭐ 1,636 | 🐛 29 | 🌐 Rust | 📅 2026-11-19: An easy to use socket.io server implementation working as a `tower` layer/service.
 * [zino](https://github.com/zino-rs/zino) ⭐ 1,154 | 🐛 8 | 🌐 Rust | 📅 2026-11-22: Zino is a next-generation framework for composable applications which provides full integrations with axum.
-* [spring-rs](https://github.com/spring-rs/spring-rs) ⭐ 1,031 | 🐛 26 | 🌐 Rust | 📅 2026-11-18: spring-rs is a microservice framework written in rust inspired by java's spring-boot, based on axum
+* [spring-rs](https://github.com/spring-rs/spring-rs) ⭐ 1,032 | 🐛 26 | 🌐 Rust | 📅 2026-11-18: spring-rs is a microservice framework written in rust inspired by java's spring-boot, based on axum
 * [tower-sessions](https://github.com/maxcountryman/tower-sessions) ⭐ 426 | 🐛 5 | 🌐 Rust | 📅 2026-10-26: Sessions as a `tower` and `axum` middleware.
 * [axum-htmx](https://github.com/robertwayne/axum-htmx) ⭐ 271 | 🐛 11 | 🌐 Rust | 📅 2026-01-20: Htmx extractors and request guards for axum.
 * [ezsockets](https://github.com/gbaranski/ezsockets) ⭐ 264 | 🐛 13 | 🌐 Rust | 📅 2026-05-18: Easy to use WebSocket library that integrates with axum.
@@ -46,7 +46,7 @@ I have not checked these projects and I don't necessarily recommend them. Use th
 * [axum-tungstenite](https://github.com/davidpdrsn/axum-tungstenite) ⭐ 25 | 🐛 6 | 🌐 Rust | 📅 2024-03-16: WebSocket connections for axum directly using tungstenite
 * [axum-helmet](https://github.com/danielkov/rust-helmet) ⭐ 24 | 🐛 0 | 🌐 Rust | 📅 2026-08-01: A security middleware library for popular Rust web frameworks, with first-class `axum` support. (Add on 2026.04.27)
 * [axum-jrpc](https://github.com/0xdeafbeef/axum-jrpc) ⭐ 21 | 🐛 1 | 🌐 Rust | 📅 2026-01-07: Json-rpc extractor for axum
-* [api-error](https://github.com/centreon/rs-api-error) ⭐ 18 | 🐛 2 | 🌐 Rust | 📅 2026-11-12: A proc macro to define HTTP errors in a thiserror way. It automatically implements `IntoResponse` for your error types. Allowing you to directly return `Result<(), MyError` from your axum handlers.
+* [api-error](https://github.com/centreon/rs-api-error) ⭐ 18 | 🐛 0 | 🌐 Rust | 📅 2026-11-23: A proc macro to define HTTP errors in a thiserror way. It automatically implements `IntoResponse` for your error types. Allowing you to directly return `Result<(), MyError` from your axum handlers.
 * [tower-otel](https://github.com/mattiapenati/tower-otel) ⭐ 14 | 🐛 6 | 🌐 Rust | 📅 2026-11-23: OpenTelemetry layer for HTTP/gRPC services with optional axum integration.
 * [axum-serde](https://github.com/gengteng/axum-serde) ⭐ 12 | 🐛 1 | 🌐 Rust | 📅 2026-04-18: Provides multiple serde-based extractors / responses, also offers a macro to easily customize serde-based extractors / responses.
 * [axum-rails-cookie](https://github.com/endoze/axum-rails-cookie) ⭐ 6 | 🐛 0 | 🌐 Rust | 📅 2026-11-19: Extract rails session cookies in axum based apps.
@@ -87,16 +87,16 @@ I have not checked these projects and I don't necessarily recommend them. Use th
 
 Probably the best way to learn how to use axum is by looking at projects that are providing service.
 
-* [crates.io](https://crates.io/) itself uses axum as a web library and [diesel](https://crates.io/crates/diesel) for database access.  [GitHub](https://github.com/rust-lang/crates.io/) ⭐ 3,768 | 🐛 110 | 🌐 Rust | 📅 2026-11-23  (axum 0.8.9)
+* [crates.io](https://crates.io/) itself uses axum as a web library and [diesel](https://crates.io/crates/diesel) for database access.  [GitHub](https://github.com/rust-lang/crates.io/) ⭐ 3,767 | 🐛 106 | 🌐 Rust | 📅 2026-11-24  (axum 0.8.9)
 
 ## 🖼️ Project showcase (axum 0.8.x)
 
 * [ROAPI](https://github.com/roapi/roapi) ⭐ 3,435 | 🐛 90 | 🌐 Rust | 📅 2026-03-25: Create full-fledged APIs for static datasets without writing a single line of code. (axum 0.8)
 * [wastebin](https://github.com/matze/wastebin) ⭐ 894 | 🐛 30 | 🌐 Rust | 📅 2026-10-20: A minimalist pastebin service. (axum 0.8)
 * [turbo.fish](https://turbo.fish/) ([repository](https://github.com/jplatte/turbo.fish) ⚠️ Archived): Find out for yourself 😉 (archived; axum 0.8.1)
-* [ReductStore](https://github.com/reductstore/reductstore) ⭐ 380 | 🐛 9 | 🌐 Rust | 📅 2026-11-23: A time series database for storing and managing large amounts of blob data. (axum 0.8.7)
+* [ReductStore](https://github.com/reductstore/reductstore) ⭐ 380 | 🐛 8 | 🌐 Rust | 📅 2026-11-23: A time series database for storing and managing large amounts of blob data. (axum 0.8.7)
 * [fx](https://github.com/rikhuijzer/fx) ⭐ 342 | 🐛 12 | 🌐 Rust | 📅 2026-11-14: A (micro)blogging server that you can self-host. (axum 0.8)
-* [freedit](https://github.com/freedit-org/freedit) ⭐ 317 | 🐛 12 | 🌐 Rust | 📅 2026-11-21: A forum powered by rust. (axum 0.8.7)
+* [freedit](https://github.com/freedit-org/freedit) ⭐ 318 | 🐛 12 | 🌐 Rust | 📅 2026-11-21: A forum powered by rust. (axum 0.8.7)
 * [axum\_admin](https://github.com/lingdu1234/axum_admin) ⭐ 312 | 🐛 8 | 🌐 Rust | 📅 2026-06-24: An admin panel built with **axum**, Sea-orm and Vue 3. (axum 0.8.8)
 * [qiluo-admin](https://github.com/chelunfu/qiluo_admin) ⭐ 248 | 🐛 1 | 🌐 Rust | 📅 2026-07-22 | Axum + SeaORM + JWT + Scheduled + Tasks + SnowId + Redis + Memory + VUE3 | DB: MySQL, Postgres, SQLite. (axum 0.8.9)
 * [KeyCompute](https://github.com/aiqubits/keycompute) ⭐ 223 | 🐛 1 | 🌐 Rust | 📅 2026-11-09: KeyCompute is a high-performance, scalable, and ready-to-use AI computing power service platform. (axum 0.8; added on 2026.04.27)
@@ -104,10 +104,10 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 * [clean\_axum\_demo](https://github.com/sukjaelee/clean_axum_demo) ⭐ 205 | 🐛 0 | 🌐 Rust | 📅 2025-08-09: A modern, clean-architecture Rust API server template built with Axum and SQLx. It incorporates domain-driven design, repository patterns, JWT authentication, file uploads, Swagger documentation, OpenTelemetry. (axum 0.8.3)
 * [RUSTfulapi](https://github.com/robatipoor/rustfulapi) ⭐ 201 | 🐛 3 | 🌐 Rust | 📅 2025-03-06: Reusable template for building REST Web Services in Rust. Uses axum and SeaORM. (axum 0.8.1)
 * [CLOMonitor](https://clomonitor.io) ([repository](https://github.com/cncf/clomonitor) ⭐ 151 | 🐛 34 | 🌐 Rust | 📅 2026-11-18): Checks open source projects repositories to verify they meet certain best practices. (axum 0.8.8)
-* [axum-rest-api-example](https://github.com/sheroz/axum-rest-api-sample) ⭐ 134 | 🐛 0 | 🌐 Rust | 📅 2026-06-06: REST API Web service in Rust using axum, JSON Web Tokens (JWT), SQLx, PostgreSQL, Redis, Docker, structured error handling, and end-to-end API tests. (axum 0.8)
+* [axum-rest-api-example](https://github.com/sheroz/axum-rest-api-sample) ⭐ 133 | 🐛 0 | 🌐 Rust | 📅 2026-06-06: REST API Web service in Rust using axum, JSON Web Tokens (JWT), SQLx, PostgreSQL, Redis, Docker, structured error handling, and end-to-end API tests. (axum 0.8)
 * [webshelf](https://github.com/aiqubits/webshelf) ⭐ 66 | 🐛 0 | 🌐 Rust | 📅 2026-07-06: 🤘 A convenient way to develop your web service with one click. (axum 0.8.8)
 * [lishuuro.org](https://github.com/uros-5/backend-lishuuro) ⭐ 28 | 🐛 0 | 🌐 Rust | 📅 2025-08-01: Small chess variant server that uses axum for the backend. (axum 0.8.3)
-* [tower-mcp](https://github.com/joshrotenberg/tower-mcp) ⭐ 14 | 🐛 4 | 🌐 Rust | 📅 2026-11-20: Tower-native Model Context Protocol (MCP) implementation. (axum 0.8)
+* [tower-mcp](https://github.com/joshrotenberg/tower-mcp) ⭐ 14 | 🐛 5 | 🌐 Rust | 📅 2026-11-24: Tower-native Model Context Protocol (MCP) implementation. (axum 0.8)
 * [xidl](https://github.com/xidl/xidl) ⭐ 12 | 🐛 5 | 🌐 Rust | 📅 2026-11-17: Using axum just like tonic, declare IDL, then generate server, client and OpenAPI. (axum 0.8; added on 2026.04.27)
 * [remotehiro](https://www.remotehiro.com/) is a job board with performance, accessibility, and focus in mind.  [GitHub](https://github.com/tacohirosystems/remotehiro) ⭐ 12 | 🐛 1 | 🌐 SQL | 📅 2026-10-17 (axum 0.8; added on 2026.05.02)
 * [gitore](https://codeberg.org/kallisti5/gitore): A fork of `rgit`. (axum 0.8)
@@ -115,9 +115,9 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 
 ## 🖼️ Project showcase (old)
 
-* [Svix](https://www.svix.com) ([repository](https://github.com/svix/svix-webhooks) ⭐ 3,488 | 🐛 77 | 🌐 Rust | 📅 2026-11-21): Enterprise-ready webhook service. (axum 0.7.9)
-* [realworld-axum-sqlx](https://github.com/launchbadge/realworld-axum-sqlx) ⭐ 1,118 | 🐛 14 | 🌐 Rust | 📅 2023-12-30: A Rust implementation of the [Realworld](https://github.com/gothinkster/realworld) ⭐ 84,405 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-20 demo app spec using axum and [SQLx](https://crates.io/crates/sqlx). (axum 0.3.4) See [fork](https://github.com/davidpdrsn/realworld-axum-sqlx) ⭐ 237 | 🐛 2 | 🌐 Rust | 📅 2024-07-25 with newer dependencies. (axum 0.7.3)
-* [Rustapi](https://github.com/ndelvalle/rustapi) ⭐ 550 | 🐛 0 | 🌐 Rust | 📅 2026-11-22: RESTful API template using MongoDB. (axum 0.7.5)
+* [Svix](https://www.svix.com) ([repository](https://github.com/svix/svix-webhooks) ⭐ 3,488 | 🐛 73 | 🌐 Rust | 📅 2026-11-24): Enterprise-ready webhook service. (axum 0.7.9)
+* [realworld-axum-sqlx](https://github.com/launchbadge/realworld-axum-sqlx) ⭐ 1,118 | 🐛 14 | 🌐 Rust | 📅 2023-12-30: A Rust implementation of the [Realworld](https://github.com/gothinkster/realworld) ⭐ 84,408 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-20 demo app spec using axum and [SQLx](https://crates.io/crates/sqlx). (axum 0.3.4) See [fork](https://github.com/davidpdrsn/realworld-axum-sqlx) ⭐ 237 | 🐛 2 | 🌐 Rust | 📅 2024-07-25 with newer dependencies. (axum 0.7.3)
+* [Rustapi](https://github.com/ndelvalle/rustapi) ⭐ 551 | 🐛 0 | 🌐 Rust | 📅 2026-11-23: RESTful API template using MongoDB. (axum 0.7.5)
 * [Jotsy](https://github.com/ohsayan/jotsy) ⭐ 515 | 🐛 8 | 🌐 Rust | 📅 2022-11-28: Self-hosted notes app powered by Skytable, axum and Tokio. (axum 0.5.17)
 * [Hatsu](https://github.com/importantimport/hatsu) ⭐ 259 | 🐛 10 | 🌐 Rust | 📅 2026-11-07: 🩵 Self-hosted & Fully-automated ActivityPub Bridge for Static Sites. (axum 0.7)
 * [emojied](https://github.com/sekunho/emojied) ⭐ 196 | 🐛 1 | 🌐 Rust | 📅 2025-12-18: Shorten URLs to emojis! (axum 0.6)
@@ -166,4 +166,4 @@ Probably the best way to learn how to use axum is by looking at projects that ar
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
