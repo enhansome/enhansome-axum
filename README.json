@@ -19,7 +19,7 @@
             "open_issues": 26,
             "owner": "loco-rs",
             "repo": "loco",
-            "stars": 9676,
+            "stars": 9678,
             "topics": [
               "api",
               "axum",
@@ -100,7 +100,7 @@
             "open_issues": 26,
             "owner": "summer-rs",
             "repo": "summer-rs",
-            "stars": 1032,
+            "stars": 1034,
             "topics": [
               "axum",
               "cron-job",
@@ -409,7 +409,7 @@
             "id": 519310583,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-08T12:45:56Z",
+            "last_commit": "2026-11-29T12:25:39Z",
             "open_issues": 1,
             "owner": "abdolence",
             "repo": "axum-streams-rs",
@@ -991,7 +991,7 @@
             "open_issues": 30,
             "owner": "matze",
             "repo": "wastebin",
-            "stars": 894,
+            "stars": 893,
             "topics": [
               "axum",
               "pastebin",
@@ -1038,8 +1038,8 @@
             "id": 441299511,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:41:06Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-29T05:13:15Z",
+            "open_issues": 15,
             "owner": "reductstore",
             "repo": "reductstore",
             "stars": 467,
@@ -1394,7 +1394,7 @@
             "id": 1143689995,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T01:00:16Z",
+            "last_commit": "2026-11-29T06:37:34Z",
             "open_issues": 4,
             "owner": "joshrotenberg",
             "repo": "tower-mcp",
@@ -1423,8 +1423,8 @@
             "id": 1021129025,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:50:56Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-29T04:13:57Z",
+            "open_issues": 2,
             "owner": "xidl",
             "repo": "xidl",
             "stars": 12,
@@ -1484,10 +1484,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-26T12:38:36Z",
-            "open_issues": 74,
+            "open_issues": 75,
             "owner": "svix",
             "repo": "svix-webhooks",
-            "stars": 3491,
+            "stars": 3499,
             "topics": [
               "api",
               "background-jobs",
@@ -1528,7 +1528,7 @@
             "open_issues": 14,
             "owner": "launchbadge",
             "repo": "realworld-axum-sqlx",
-            "stars": 1117,
+            "stars": 1116,
             "topics": []
           },
           "first_seen": "2026-08-28T15:41:18.884Z"
@@ -1549,7 +1549,7 @@
             "open_issues": 0,
             "owner": "ndelvalle",
             "repo": "rustapi",
-            "stars": 551,
+            "stars": 552,
             "topics": [
               "api",
               "axum",
@@ -1578,7 +1578,7 @@
             "open_issues": 8,
             "owner": "ohsayan",
             "repo": "jotsy",
-            "stars": 515,
+            "stars": 514,
             "topics": [
               "bootstrap",
               "css",
@@ -1986,7 +1986,7 @@
             "open_issues": 0,
             "owner": "danipardo",
             "repo": "petclinic",
-            "stars": 14,
+            "stars": 13,
             "topics": []
           },
           "first_seen": "2026-08-28T15:41:18.884Z"
@@ -2207,7 +2207,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:26:00.990Z",
+    "last_updated": "2026-11-29T12:40:16.484Z",
     "original_repository_info": {
       "archived": false,
       "description": "Tutorials, showcases and extensions for the axum web site building crate written in Rust",
